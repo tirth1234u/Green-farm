@@ -1,0 +1,306 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Organic Farming Business - Green Farms</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link
+    rel="stylesheet"
+    href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"
+  />
+  <style>
+    .hero {
+      background: linear-gradient(rgba(0, 0, 0, 0.5), rgba(0, 0, 0, 0.5)),
+        url("https://images.unsplash.com/photo-1501004318641-b39e6451bec6?auto=format&fit=crop&w=2070&q=80");
+      background-size: cover;
+      background-position: center;
+      height: 90vh;
+    }
+    .product-card {
+      transition: all 0.3s ease;
+    }
+    .product-card:hover {
+      transform: translateY(-5px);
+      box-shadow: 0 10px 20px rgba(0, 0, 0, 0.1);
+    }
+    @keyframes fadeInUp {
+      from {
+        opacity: 0;
+        transform: translateY(20px);
+      }
+      to {
+        opacity: 1;
+        transform: translateY(0);
+      }
+    }
+    .animate-fadeInUp {
+      animation: fadeInUp 1s ease-out forwards;
+    }
+  </style>
+</head>
+<body class="font-sans bg-gray-50">
+  <!-- NAVIGATION -->
+  <nav class="bg-green-800 text-white sticky top-0 z-50 shadow-lg">
+    <div class="container mx-auto px-4 py-3 flex justify-between items-center">
+      <div class="flex items-center space-x-2">
+        <i class="fas fa-leaf text-2xl"></i>
+        <span class="text-xl font-bold">Green Farms</span>
+      </div>
+      
+      <div class="hidden md:flex space-x-8 items-center">
+        <a href="#home" data-view="home" class="nav-link hover:text-green-200 transition">Home</a>
+        <a href="#about" data-view="about" class="nav-link hover:text-green-200 transition">About</a>
+        <a href="#products" data-view="products" class="nav-link hover:text-green-200 transition">Products</a>
+        <a href="#contact" data-view="contact" class="nav-link hover:text-green-200 transition">Contact</a>
+        <a href="#" id="login-link" class="bg-green-600 hover:bg-green-700 text-white px-4 py-2 rounded-full font-semibold transition">Login</a>
+        <a href="#" id="register-link" class="bg-white hover:bg-gray-100 text-green-800 px-4 py-2 rounded-full font-semibold transition">Register</a>
+      </div>
+    </div>
+  </nav>
+
+  <!-- HOME -->
+  <div id="main-content-wrapper">
+    <section id="home" class="hero flex items-center justify-center text-white min-h-screen">
+      <div class="text-center px-4">
+        <h1 class="text-4xl md:text-6xl font-bold mb-4 animate-fadeInUp">
+          Sustainable Farming for a Healthier Future
+        </h1>
+        <p class="text-xl md:text-2xl mb-8 animate-fadeInUp" style="animation-delay: 0.3s">
+          Organic, locally grown produce straight from our farm to your table
+        </p>
+        <div class="animate-fadeInUp" style="animation-delay: 0.6s">
+          <a href="#products" data-view="products"
+            class="nav-link bg-green-600 hover:bg-green-700 text-white px-6 py-3 rounded-full font-semibold mr-4 transition"
+            >Our Products</a
+          >
+          <a href="#contact" data-view="contact"
+            class="nav-link bg-white hover:bg-gray-100 text-green-800 px-6 py-3 rounded-full font-semibold transition"
+            >Contact Us</a
+          >
+        </div>
+      </div>
+    </section>
+  </div>
+
+  <!-- ABOUT -->
+  <section id="about" class="page-view py-16 bg-white hidden min-h-screen">
+    <div class="container mx-auto px-4">
+      <div class="text-center mb-12">
+        <h2 class="text-4xl font-bold text-green-800 mb-4">🌱 About Green Farms</h2>
+        <p class="text-gray-600 max-w-2xl mx-auto">
+          Green Farms is dedicated to providing high-quality organic produce using sustainable and eco-friendly farming techniques.
+        </p>
+        <div class="w-20 h-1 bg-green-600 mx-auto mt-4"></div>
+      </div>
+      <div class="grid grid-cols-1 md:grid-cols-2 gap-10 items-center">
+        <img src="https://images.unsplash.com/photo-1511690743698-d9d85f2fbf38?auto=format&fit=crop&w=800&q=80" width="300" height="300" class="rounded-xl shadow-lg"/>
+        <div>
+          <h3 class="text-2xl font-semibold text-green-700 mb-4">Why Choose Us?</h3>
+          <ul class="text-gray-700 space-y-2">
+            <li>✔ 100% Organic farming practices</li>
+            <li>✔ Fresh and locally sourced produce</li>
+            <li>✔ Sustainable and eco-friendly farming</li>
+            <li>✔ Community-driven initiatives</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- PRODUCTS -->
+  <section id="products" class="page-view py-16 bg-gray-50 hidden min-h-screen">
+    <div class="container mx-auto px-4">
+      <div class="text-center mb-12">
+        <h2 class="text-4xl font-bold text-green-800 mb-4">🌾 Our Organic Products</h2>
+        <p class="text-gray-600 max-w-2xl mx-auto">Discover our fresh organic items grown with care and respect for nature.</p>
+        <div class="w-20 h-1 bg-green-600 mx-auto mt-4"></div>
+      </div>
+
+      <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+        <div class="bg-white rounded-lg overflow-hidden shadow-md product-card">
+          <img src="https://images.unsplash.com/photo-1567306226416-28f0efdc88ce?auto=format&fit=crop&w=800&q=80" class="h-48 w-full object-cover"/>
+          <div class="p-6">
+            <h3 class="text-xl font-semibold text-green-800 mb-2">Organic Apples</h3>
+            <p class="text-gray-600 mb-2">Freshly picked apples from our orchard.</p>
+            <p class="font-bold text-green-700">$3.50 / kg</p>
+          </div>
+        </div>
+
+        <div class="bg-white rounded-lg overflow-hidden shadow-md product-card">
+          <img src="https://www.buildrestfoods.com/wp-content/uploads/2020/08/lettuce.jpg" class="h-48 w-full object-cover"/>
+          <div class="p-6">
+            <h3 class="text-xl font-semibold text-green-800 mb-2">Fresh Lettuce</h3>
+            <p class="text-gray-600 mb-2">Crisp, green, and healthy leaves.</p>
+            <p class="font-bold text-green-700">$2.00 / kg</p>
+          </div>
+        </div>
+
+        <div class="bg-white rounded-lg overflow-hidden shadow-md product-card">
+          <img src="https://cdn.pixabay.com/photo/2024/02/15/03/59/honey-8574616_1280.jpg" class="h-48 w-full object-cover"/>
+          <div class="p-6">
+            <h3 class="text-xl font-semibold text-green-800 mb-2">Pure Honey</h3>
+            <p class="text-gray-600 mb-2">Natural, unprocessed honey harvested sustainably.</p>
+            <p class="font-bold text-green-700">$5.00 / jar</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTACT -->
+  <section id="contact" class="page-view py-16 bg-white hidden min-h-screen">
+    <div class="container mx-auto px-4 max-w-2xl">
+      <h2 class="text-4xl font-bold text-green-800 mb-6 text-center">📞 Contact Us</h2>
+      <div class="bg-gray-50 p-8 rounded-lg shadow-lg">
+        <ul class="text-gray-700 mb-6 space-y-2">
+          <li><strong>📍 Address:</strong> Green Farms,Khed tasiya road , Himmatnagar, Gujarat, India</li>
+          <li><strong>📞 Phone:</strong> +91 98765 43210</li>
+          <li><strong>✉️ Email:</strong> info@greenfarms.com</li>
+        </ul>
+        <form>
+          <input type="text" placeholder="Your Name" class="w-full mb-3 px-4 py-2 border rounded-lg">
+          <input type="email" placeholder="Your Email" class="w-full mb-3 px-4 py-2 border rounded-lg">
+          <textarea rows="4" placeholder="Your Message" class="w-full mb-4 px-4 py-2 border rounded-lg"></textarea>
+          <button class="w-full bg-green-600 hover:bg-green-700 text-white font-bold py-3 rounded-full">Send</button>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <!-- FRUIT & VEG -->
+  <section id="fruitveg" class="page-view py-16 bg-white hidden min-h-screen">
+    <div class="container mx-auto px-4">
+      <h2 class="text-4xl font-bold text-green-800 mb-8 text-center">🍎 Fruits & Vegetables Price List</h2>
+      <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+
+        <div class="product-card bg-white rounded-lg shadow p-4">
+          <img src="https://th.bing.com/th/id/OIP.5_CpIOI5A_vQnhZo_eXFEAHaE7?w=241&h=180&c=7&r=0&o=7&dpr=1.3&pid=1.7&rm=3" class="rounded-lg mb-3 h-40 w-full object-cover">
+          <h3 class="font-bold text-green-800">Tomatoes - $2.50/kg</h3>
+        </div>
+
+        <div class="product-card bg-white rounded-lg shadow p-4">
+          <img src="https://th.bing.com/th/id/OIP.Gf87yfk-XAtiv9mpkt5sywHaLH?w=121&h=182&c=7&r=0&o=7&dpr=1.3&pid=1.7&rm=3" class="rounded-lg mb-3 h-40 w-full object-cover">
+          <h3 class="font-bold text-green-800">Carrots - $1.80/kg</h3>
+        </div>
+
+        <div class="product-card bg-white rounded-lg shadow p-4">
+          <img src="https://th.bing.com/th/id/OIP.Md3uKwmno_8snLC0N9hNXwHaHa?w=150&h=180&c=7&r=0&o=7&dpr=1.3&pid=1.7&rm=3" class="rounded-lg mb-3 h-40 w-full object-cover">
+          <h3 class="font-bold text-green-800">Spinach - $1.50/kg</h3>
+        </div>
+
+        <div class="product-card bg-white rounded-lg shadow p-4">
+          <img src="https://images.pexels.com/photos/102104/pexels-photo-102104.jpeg?auto=compress&cs=tinysrgb&dpr=1&w=500" class="rounded-lg mb-3 h-40 w-full object-cover">
+          <h3 class="font-bold text-green-800">Apples - $3.20/kg</h3>
+        </div>
+
+        <div class="product-card bg-white rounded-lg shadow p-4">
+          <img src="https://www.gardeningknowhow.com/wp-content/uploads/2021/07/strawberry-400x533.jpg" class="rounded-lg mb-3 h-40 w-full object-cover">
+          <h3 class="font-bold text-green-800">Strawberries - $4.50/kg</h3>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- LOGIN -->
+  <section id="login" class="page-view py-16 bg-gray-50 hidden min-h-screen">
+    <div class="container mx-auto px-4 max-w-lg">
+      <div class="bg-white p-8 rounded-lg shadow-lg">
+        <h2 class="text-3xl font-bold text-center text-green-800 mb-6">
+          Login to Your Account
+        </h2>
+        <form id="login-form">
+          <div class="mb-4">
+            <label class="block text-gray-700 mb-2">Email Address</label>
+            <input type="email" id="login-email" class="w-full px-4 py-2 border border-gray-300 rounded-lg focus:ring-2 focus:ring-green-600" required />
+          </div>
+          <div class="mb-6">
+            <label class="block text-gray-700 mb-2">Password</label>
+            <input type="password" id="login-password" class="w-full px-4 py-2 border border-gray-300 rounded-lg focus:ring-2 focus:ring-green-600" required />
+          </div>
+          <button type="submit" class="w-full bg-green-600 hover:bg-green-700 text-white font-bold py-3 rounded-full">
+            Log In
+          </button>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <!-- REGISTER -->
+  <section id="register" class="page-view py-16 bg-gray-50 hidden min-h-screen">
+    <div class="container mx-auto px-4 max-w-lg">
+      <div class="bg-white p-8 rounded-lg shadow-lg">
+        <h2 class="text-3xl font-bold text-center text-green-800 mb-6">
+          Create an Account
+        </h2>
+        <form id="register-form">
+          <div class="mb-4">
+            <label class="block text-gray-700 mb-2">Full Name</label>
+            <input type="text" id="reg-name" class="w-full px-4 py-2 border border-gray-300 rounded-lg focus:ring-2 focus:ring-green-600" required />
+          </div>
+          <div class="mb-4">
+            <label class="block text-gray-700 mb-2">Email Address</label>
+            <input type="email" id="reg-email" class="w-full px-4 py-2 border border-gray-300 rounded-lg focus:ring-2 focus:ring-green-600" required />
+          </div>
+          <div class="mb-4">
+            <label class="block text-gray-700 mb-2">Phone Number</label>
+            <input type="tel" id="reg-phone" class="w-full px-4 py-2 border border-gray-300 rounded-lg focus:ring-2 focus:ring-green-600" required />
+          </div>
+          <div class="mb-6">
+            <label class="block text-gray-700 mb-2">Password</label>
+            <input type="password" id="reg-password" class="w-full px-4 py-2 border border-gray-300 rounded-lg focus:ring-2 focus:ring-green-600" required />
+          </div>
+          <button type="submit" class="w-full bg-green-600 hover:bg-green-700 text-white font-bold py-3 rounded-full">
+            Register
+          </button>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <!-- SCRIPT -->
+  <script>
+    const viewIds = ["home", "about", "products", "contact", "login", "register", "fruitveg"];
+    function showView(id) {
+      viewIds.forEach(v => {
+        const el = document.getElementById(v);
+        if (el) el.classList.toggle("hidden", v !== id);
+      });
+      window.scrollTo({ top: 0, behavior: "smooth" });
+    }
+
+    document.querySelectorAll(".nav-link").forEach(link => {
+      link.addEventListener("click", e => {
+        e.preventDefault();
+        const view = link.getAttribute("data-view");
+        if (view) showView(view);
+      });
+    });
+
+    document.getElementById("login-link").addEventListener("click", e => {
+      e.preventDefault();
+      showView("login");
+    });
+
+    document.getElementById("register-link").addEventListener("click", e => {
+      e.preventDefault();
+      showView("register");
+    });
+
+    document.getElementById("login-form").addEventListener("submit", e => {
+      e.preventDefault();
+      alert("✅ Login successful! Welcome to Green Farms.");
+      showView("fruitveg");
+    });
+
+    document.getElementById("register-form").addEventListener("submit", e => {
+      e.preventDefault();
+      alert("🎉 Registration successful! Please log in now.");
+      showView("login");
+    });
+
+    document.addEventListener("DOMContentLoaded", () => showView("home"));
+  </script>
+</body>
+</html>
